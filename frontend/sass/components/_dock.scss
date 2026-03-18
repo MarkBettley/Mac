@@ -1,0 +1,31 @@
+.dock {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+  padding: 10px 16px;
+  border-radius: $radius-xl;
+  background: $dock-bg;
+  backdrop-filter: blur(18px);
+  box-shadow: $shadow-dock;
+  align-items: center;
+}
+.dock-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: $radius-app-icon;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease-out;
+  cursor: pointer;
+}
+.dock-icon:hover { transform: scale(1.4) translateY(-12px); }
+.dock-icon.active::after {
+  content: '';
+  position: absolute;
+  width: 6px; height: 6px; border-radius: 50%;
+  background: #fff; bottom: -8px;
+}

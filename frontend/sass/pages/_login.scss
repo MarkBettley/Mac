@@ -1,0 +1,15 @@
+.login-page {
+  min-height: 100vh;
+  position: relative;
+}
+.login-background {
+  position: absolute; inset: 0; background: url('../assets/wallpapers/default.svg') center/cover no-repeat; filter: blur(20px) saturate(1.1);
+}
+.login-container {
+  position: relative; z-index: 2; @include flex-center; flex-direction: column; gap: 12px; padding: 40px; max-width: 420px; margin: 10vh auto;
+  background: rgba(255,255,255,0.06); border-radius: $radius-xl; backdrop-filter: blur(10px);
+}
+.avatar img { width: 120px; height: 120px; border-radius: 50%; border: 3px solid rgba(255,255,255,0.3); }
+.user-name { font-weight: 700; font-size: 20px; }
+.password-field { display:flex; gap:8px; align-items:center; margin-top:12px; }
+.password-field input { padding: 10px 12px; border-radius: $radius-xl; border: none; background: rgba(255,255,255,0.12); color: #fff; }

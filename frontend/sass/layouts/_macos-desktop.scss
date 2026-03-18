@@ -1,0 +1,12 @@
+.desktop {
+  position: relative;
+  min-height: 100vh;
+  background: url('../assets/wallpapers/default.svg') center/cover no-repeat;
+  overflow: hidden;
+}
+.floating-window {
+  @include glass-effect(0.72, 12px);
+  border-radius: $radius-large;
+  box-shadow: $shadow-medium;
+  padding: 12px;
+}
